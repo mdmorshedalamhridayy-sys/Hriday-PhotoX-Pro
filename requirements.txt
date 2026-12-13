@@ -1,0 +1,5 @@
+PyQt5==5.15.9
+Pillow==9.5.0
+numpy==1.24.4
+rawpy==0.18.1; platform_system == 'Windows'
+PyInstaller==5.13.2
